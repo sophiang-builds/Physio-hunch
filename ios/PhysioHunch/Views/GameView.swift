@@ -220,6 +220,6 @@ struct GameView: View {
 }
 
 #Preview {
-    ReviewNotice()
+    GameView()
         .tint(Brand.violet)
 }
